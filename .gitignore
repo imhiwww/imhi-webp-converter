@@ -1,0 +1,31 @@
+# Log & Debug Files (Jangan sampai log error server klien/lokal ke-upload)
+*.log
+debug.log
+error_log
+
+# OS Generated Files (Sampah dari sistem operasi)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor Settings (Setingan VS Code / PHPStorm lokal lo)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# File arsip/zip (Hasil build release yang biasa lo upload ke WP)
+*.zip
+*.tar.gz
+*.rar
+
+# Folder Dependencies (Buat jaga-jaga kalau ke depannya lo pakai Composer atau NPM)
+vendor/
+node_modules/
