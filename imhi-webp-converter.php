@@ -3,7 +3,7 @@
  * Plugin Name: Imhi WebP & AVIF Converter
  * Plugin URI: https://imhiwww.com/plugins/imhi-webp-converter
  * Description: Enterprise-grade image optimizer. Otomatis mengkonversi gambar ke format Next-Gen (WebP/AVIF) dengan arsitektur modern.
- * Version: 2.0.0
+ * Version: 2.0.1
  * Author: Iman Himawan
  * Author URI: https://imanhimawan.com
  * Text Domain: imhi-webp
@@ -15,7 +15,7 @@ declare(strict_types=1);
 defined('ABSPATH') || exit;
 
 // Definisikan konstanta plugin
-define('IMHI_WEBP_VERSION', '2.0.0');
+define('IMHI_WEBP_VERSION', '2.0.1');
 define('IMHI_WEBP_DIR', plugin_dir_path(__FILE__));
 define('IMHI_WEBP_URL', plugin_dir_url(__FILE__));
 

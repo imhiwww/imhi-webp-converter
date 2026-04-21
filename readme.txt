@@ -4,7 +4,7 @@ Tags: image optimizer, webp, avif, image compression, bulk convert, imhiwww
 Requires at least: 6.0
 Tested up to: 6.5
 Requires PHP: 8.2
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,6 +49,9 @@ Sangat kompatibel! Plugin ini memanipulasi *routing* URL dengan aman menggunakan
 3. Tab System Health untuk memantau modul server PHP.
 
 == Changelog ==
+
+= 2.0.1 (April 2026) =
+* **Docs:** Menambahkan README.md dan readme.txt, bump versi ke 2.0.1 
 
 = 2.0.0 =
 * Rombak total arsitektur kode ke standar PHP 8.2 (Readonly Classes, Match Expressions).
